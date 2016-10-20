@@ -10,21 +10,21 @@ sudo apt-get install nodejs
 sudo apt-get install npm
 ```
 
-1.  Update `npm` to the most recent version:
+2.  Update `npm` to the most recent version:
 
 ```
 npm install npm@latest -g
 ```
 
-1. Logout
-1. Login
-1. (At this point, the `npm` command will probably not be found.) Create soft link:
+3. Logout
+4. Login
+5. (At this point, the `npm` command will probably not be found.) Create soft link:
 
 ```
 sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
-1. Update `nodejs` (http://askubuntu.com/questions/695155/node-nodejs-have-different-version):
+6. Update `nodejs` (http://askubuntu.com/questions/695155/node-nodejs-have-different-version):
 
 ```
 sudo npm cache clean -f
@@ -32,13 +32,13 @@ sudo npm install -g n
 sudo n stable
 ```
 
-1. Install Blueprint.js CLI (https://github.com/onehilltech/blueprint-cli):
+7. Install Blueprint.js CLI (https://github.com/onehilltech/blueprint-cli):
 
 ```
 npm install -g @onehilltech/blueprint-cli
 ```
 
-1. Use Blueprint.js to create a project (https://github.com/onehilltech/blueprint-cli):
+8. Use Blueprint.js to create a project (https://github.com/onehilltech/blueprint-cli):
 
 ```
 blueprint new -n buckchat
