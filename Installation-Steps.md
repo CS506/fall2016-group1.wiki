@@ -32,6 +32,17 @@ These steps will get you up and running with the Blueprint.js project. **These s
 
         blueprint new -n buckchat
 
+9. Start the application (from within the `buckchat` directory):
+
+        node ./app
+        
+
+## Installing Node.js dependencies
+
+As we build the project, we will continue to add dependencies. These are stored in the `node_modules` directory. These are *not* pushed to the GitHub repo, so new dependencies must be continually installed with the following command (from within the `buckchat` directory):
+
+    npm install
+
 
 ## MongoDB startup
 
