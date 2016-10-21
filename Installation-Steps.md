@@ -1,6 +1,6 @@
-## Core steps
+## Blueprint.js installation
 
-These steps will get you up and running with the Blueprint.js project.
+These steps will get you up and running with the Blueprint.js project. **These steps are unnecessary if you are using an existing project (e.g. downloaded from our repo).**
 
 1. Install `nodejs` and `npm` (https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-an-ubuntu-14-04-server):
 
@@ -32,13 +32,23 @@ These steps will get you up and running with the Blueprint.js project.
 
         blueprint new -n buckchat
 
-## Other stuff
+
+## MongoDB startup
+
+After installing MongoDB, run the following command to to start the database:
+
+    mongod --smallfiles --fork --logpath /var/log/mongodb.log
+
+Make sure a regular user has permissions to the log directory and data directory. If you get an error, check the log file for the error message. Be sure you have enough space on your machine.
+
+
+## Other notes
 
 This stuff is optional.
 
-1. Install most recent version of `git` (http://unix.stackexchange.com/a/170831):
+Install most recent version of `git` (http://unix.stackexchange.com/a/170831):
 
-        sudo add-apt-repository ppa:git-core/ppa -y
-        sudo apt-get update
-        sudo apt-get install git -y
-        git --version
+    sudo add-apt-repository ppa:git-core/ppa -y
+    sudo apt-get update
+    sudo apt-get install git -y
+    git --version
