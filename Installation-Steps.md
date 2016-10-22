@@ -43,11 +43,15 @@ These steps will get you up and running with the Blueprint.js project.
 
 1. Install MongoDB Community Edition for Ubuntu: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
 
+1. If the directory doesn't exist yet, create the `dbPath` for MongoDB: `/data/db`. Set permissions so that you can write to the directory without `sudo` (see `chown` command for this).
+
 1. Run the following command to to start a MongoDB instance:
 
         mongod --smallfiles --fork --logpath /var/log/mongodb.log
 
-    Make sure a regular user has permissions to the log directory and data directory. If you get an error, check the log file for the error message. Be sure you have enough space on your machine.
+    If you get an error, check the log file for the error message. Be sure you have enough space on your machine.
+
+    For permissions errors, be sure your user account has write access to the log directory (`/var/log`) and default data directory (`/data/db`).
 
 
 ## Installing Node.js dependencies
