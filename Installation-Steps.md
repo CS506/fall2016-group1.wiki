@@ -1,3 +1,11 @@
+On this page:
+
+* [Blueprint.js installation](#blueprintjs-installation)
+* [Installing Node.js dependencies](#installing-nodejs-dependencies)
+* [Other notes](#other-notes)
+
+---
+
 # Blueprint.js installation
 
 These steps will get you up and running with the Blueprint.js project.
