@@ -1,4 +1,4 @@
-## Blueprint.js installation
+# Blueprint.js installation
 
 These steps will get you up and running with the Blueprint.js project.
 
@@ -56,14 +56,14 @@ These steps will get you up and running with the Blueprint.js project.
     For permissions errors, be sure your user account has write access to the log directory (`/var/log`) and default data directory (`/data/db`).
 
 
-## Installing Node.js dependencies
+# Installing Node.js dependencies
 
 As we build the project, we will continue to add dependencies. These are stored in the `node_modules` directory. These are *not* pushed to the GitHub repo, so new dependencies must be continually installed with the following command (from within the `buckchat` directory):
 
     npm install
 
 
-## Other notes
+# Other notes
 
 This stuff is optional.
 
