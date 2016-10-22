@@ -1,6 +1,6 @@
 ## Blueprint.js installation
 
-These steps will get you up and running with the Blueprint.js project. **These steps are unnecessary if you are using an existing project (e.g. downloaded from our repo).**
+These steps will get you up and running with the Blueprint.js project.
 
 1. Install `nodejs` and `npm` (https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-an-ubuntu-14-04-server):
 
@@ -24,7 +24,7 @@ These steps will get you up and running with the Blueprint.js project. **These s
         sudo npm install -g n
         sudo n stable
 
-7. Install Blueprint.js CLI (https://github.com/onehilltech/blueprint-cli):
+7. Install Blueprint.js CLI (https://github.com/onehilltech/blueprint-cli). **This step is unnecessary if you are using an existing project (e.g. if you downloaded our most recent repo).**
 
         npm install -g @onehilltech/blueprint-cli
 
