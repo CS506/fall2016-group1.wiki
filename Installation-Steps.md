@@ -32,25 +32,29 @@ These steps will get you up and running with the Blueprint.js project. **These s
 
         blueprint new -n buckchat
 
+1. Skip down to **"MongoDB installation and startup"** to install MongoDB. Starting the application won't work unless a database instance is running.
+
 9. Start the application (from within the `buckchat` directory):
 
         node ./app
-        
+
+
+## MongoDB installation and startup
+
+1. Install MongoDB Community Edition for Ubuntu: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+
+1. Run the following command to to start a MongoDB instance:
+
+        mongod --smallfiles --fork --logpath /var/log/mongodb.log
+
+    Make sure a regular user has permissions to the log directory and data directory. If you get an error, check the log file for the error message. Be sure you have enough space on your machine.
+
 
 ## Installing Node.js dependencies
 
 As we build the project, we will continue to add dependencies. These are stored in the `node_modules` directory. These are *not* pushed to the GitHub repo, so new dependencies must be continually installed with the following command (from within the `buckchat` directory):
 
     npm install
-
-
-## MongoDB startup
-
-After installing MongoDB, run the following command to to start the database:
-
-    mongod --smallfiles --fork --logpath /var/log/mongodb.log
-
-Make sure a regular user has permissions to the log directory and data directory. If you get an error, check the log file for the error message. Be sure you have enough space on your machine.
 
 
 ## Other notes
