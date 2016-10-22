@@ -12,8 +12,8 @@ These steps will get you up and running with the Blueprint.js project.
 
         npm install npm@latest -g
 
-3. Logout
-4. Login
+3. Exit the current terminal process and start a new one.
+
 5. (At this point, the `npm` command will probably not be found.) Create soft link:
 
         sudo ln -s /usr/bin/nodejs /usr/bin/node
