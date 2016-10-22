@@ -38,6 +38,8 @@ These steps will get you up and running with the Blueprint.js project.
 
         node ./app
 
+1. View the application at [http://localhost:5000/helloworld](http://localhost:5000/helloworld).
+
 
 ## MongoDB installation and startup
 
