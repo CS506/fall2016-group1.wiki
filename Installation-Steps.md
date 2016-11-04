@@ -1,7 +1,6 @@
 On this page:
 
 * [Blueprint.js installation](#blueprintjs-installation)
-* [Mocha](#mocha)
 * [Installing Node.js dependencies](#installing-nodejs-dependencies)
 * [Other notes](#other-notes)
 
@@ -63,12 +62,6 @@ These steps will get you up and running with the Blueprint.js project.
     If you get an error, check the log file for the error message. Be sure you have enough space on your machine.
 
     For permissions errors, be sure your user account has write access to the log directory (`/var/log`) and default data directory (`/data/db`).
-
-# Mocha
-
-Install [Mocha](https://mochajs.org/) for running tests:
-
-    npm install mocha -g
 
 # Installing Node.js dependencies
 
