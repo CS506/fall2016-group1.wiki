@@ -16,7 +16,7 @@ Install [Mocha](https://mochajs.org/) for running tests:
 
 Install [Istanbul](https://github.com/gotwarlost/istanbul) for obtaining code coverage information:
 
-    npm install -g istanbul
+    npm install istanbul -g
 
 ## Running tests
 
